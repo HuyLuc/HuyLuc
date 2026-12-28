@@ -1,4 +1,6 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/still/ho-guom-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/ho-guom.svg">
   <source media="(max-width: 600px)" srcset="./assets/ho-guom-mobile.svg">
   <img src="./assets/ho-guom.svg" width="100%" alt="Thiều Huy Lực · AI Engineer tại Hà Nội, Việt Nam. Tháp Rùa giữa Hồ Gươm trong nắng sớm.">
 </picture>
@@ -15,17 +17,17 @@ Mình đang tìm cơ hội **AI Engineer**, **AI Application Engineer** hoặc *
 
 ## Dự án nổi bật
 
-<h3><img src="./assets/voice.svg" width="38" align="absmiddle" alt=""> &nbsp;Voice2Invoice · Lập hóa đơn bằng giọng nói</h3>
+<h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/voice.svg"><img src="./assets/voice.svg" width="38" align="absmiddle" alt=""></picture> &nbsp;Voice2Invoice · Lập hóa đơn bằng giọng nói</h3>
 
 Chủ tiệm tạp hóa đọc đơn hàng bằng tiếng Việt. Ứng dụng nhận ra tên hàng, số lượng và các đơn vị quen thuộc như lạng, lốc, thùng, rồi tạo giỏ hàng để in hóa đơn có mã VietQR.
 
-<img src="./assets/voice2invoice.svg" width="100%" alt="Ví dụ minh họa. Khi nghe “Hai lốc sữa, ba quả trứng”, ứng dụng thêm 2 lốc sữa và 3 quả trứng vào giỏ.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/voice2invoice.svg"><img src="./assets/voice2invoice.svg" width="100%" alt="Ví dụ minh họa. Khi nghe “Hai lốc sữa, ba quả trứng”, ứng dụng thêm 2 lốc sữa và 3 quả trứng vào giỏ."></picture>
 
 Mình chọn **PhoWhisper-small** để nhận giọng nói khi mất mạng. Trên bộ dữ liệu VIVOS, tỷ lệ lỗi từ (WER) của mô hình này là **10,18%**, so với **28,28%** của Whisper-small.
 
 `FastAPI` · `PhoWhisper` · `Gemini` · `React` · `TypeScript` · `SQLite`
 
-<h3><img src="./assets/law.svg" width="38" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/HuyLuc/law-agent">Law Agent ↗</a> · Tra cứu luật lao động Việt Nam</h3>
+<h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/law.svg"><img src="./assets/law.svg" width="38" align="absmiddle" alt=""></picture> &nbsp;<a href="https://github.com/HuyLuc/law-agent">Law Agent ↗</a> · Tra cứu luật lao động Việt Nam</h3>
 
 Trợ lý tra cứu điều luật, hỏi lại khi thiếu dữ kiện và rà soát hợp đồng. Trước khi trả lời, hệ thống đối chiếu từng điều luật được trích dẫn với văn bản đã tìm thấy.
 
@@ -33,7 +35,7 @@ Trong bộ kiểm thử 100 câu, phiên bản V4 từ chối đúng **15/15 câ
 
 `Python` · `LangGraph` · `RAG` · `Tool calling`
 
-<h3><img src="./assets/scan.svg" width="38" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/HuyLuc/DeepFake-Detection">Deepfake Detection ↗</a> · Phân tích ảnh và video</h3>
+<h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/scan.svg"><img src="./assets/scan.svg" width="38" align="absmiddle" alt=""></picture> &nbsp;<a href="https://github.com/HuyLuc/DeepFake-Detection">Deepfake Detection ↗</a> · Phân tích ảnh và video</h3>
 
 Người xem có thể tìm đoạn video đáng ngờ trên dòng thời gian, rồi mở bản đồ nhiệt để xem vùng ảnh nào ảnh hưởng đến dự đoán của mô hình.
 
@@ -78,4 +80,4 @@ Người xem có thể tìm đoạn video đáng ngờ trên dòng thời gian, 
 
 Bạn đang xây trợ lý AI, muốn tự động hóa công việc của cửa hàng hoặc có vị trí phù hợp ở Hà Nội? Hãy [liên hệ qua huyluc323@gmail.com](mailto:huyluc323@gmail.com) hoặc [kết nối qua LinkedIn](https://www.linkedin.com/in/huy-l%E1%BB%B1c-53485b335).
 
-<img src="./assets/the-huc.svg" width="100%" alt="Cầu Thê Húc và hoa sen trên mặt Hồ Gươm">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/the-huc.svg"><img src="./assets/the-huc.svg" width="100%" alt="Cầu Thê Húc và hoa sen trên mặt Hồ Gươm"></picture>
