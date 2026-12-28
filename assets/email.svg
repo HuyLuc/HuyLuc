@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="88" height="36" viewBox="0 0 88 36" role="img" aria-labelledby="title">
+<title id="title">Email</title>
+<style>
+:root{--ink: #003d37;--mint:#007559;--lime:#84b629;--paper:#f6fff9}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="frame"><rect width="88" height="36" rx="10"/></clipPath>
+<linearGradient id="key" x2=".35" y2="1"><stop offset="0" stop-color="#0b8864" stop-opacity="1"/><stop offset="0.95" stop-color="#005848" stop-opacity="1"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="88" height="36" fill="url(#key)" rx="10"/><rect x="0.6" y="0.6" width="86.8" height="34.8" fill="none" rx="9.4" stroke="#58c197" stroke-opacity=".5" stroke-width="1.2"/><g transform="translate(13.8 9) scale(1)" ><rect x="0" y="3" width="16" height="12" rx="2" stroke="white" fill="none" stroke-width="1.6"/><path d="M1 5l7 5 7 -5" fill="none" stroke="white" stroke-width="1.6"/></g>
+<g transform="translate(37.8 22.9) scale(1)" ><g aria-label="Email" fill="white" transform="translate(0 0) scale(0.0135 -0.0135)"><path fill="inherit" d="M72 0V740H568V622H208V434H523V319H208V118H573V0Z"/>
+<path fill="inherit" d="M62 0V530H195V456H200Q210 474 228 493.5Q246 513 274.5 526.5Q303 540 345 540Q404 540 442 512Q480 484 498 440H500Q520 478 559.5 509Q599 540 665 540Q721 540 758.5 514.5Q796 489 814.5 446Q833 403 833 353V0H700V325Q700 371 677.5 400.5Q655 430 611 430Q576 430 554.5 411.5Q533 393 523.5 365Q514 337 514 308V0H381V325Q381 371 359 400.5Q337 430 292 430Q257 430 235.5 411.5Q214 393 204.5 364.5Q195 336 195 308V0Z" transform="translate(623 0)"/>
+<path fill="inherit" d="M289 540Q340 540 373 523.5Q406 507 425 487.5Q444 468 451 456H457V530H590V0H457V74H451Q444 62 425 42Q406 22 373 6Q340 -10 289 -10Q230 -10 186 13.5Q142 37 112.5 76.5Q83 116 68.5 165Q54 214 54 265Q54 316 68.5 365Q83 414 112.5 453.5Q142 493 186 516.5Q230 540 289 540ZM324 431Q279 431 248.5 406.5Q218 382 203 344Q188 306 188 265Q188 224 203 186Q218 148 248.5 123.5Q279 99 324 99Q369 99 399 123.5Q429 148 444 186Q459 224 459 265Q459 306 444 344Q429 382 399 406.5Q369 431 324 431Z" transform="translate(1507 0)"/>
+<path fill="inherit" d="M142 612Q107 612 84.5 635Q62 658 62 690Q62 722 84.5 745Q107 768 142 768Q177 768 200 745Q223 722 223 690Q223 658 200 635Q177 612 142 612ZM76 0V530H209V0Z" transform="translate(2148 0)"/>
+<path fill="inherit" d="M72 0 73 760H205V0Z" transform="translate(2422 0)"/>
+</g>
+</g>
+</g>
+</svg>
